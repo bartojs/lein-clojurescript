@@ -1,3 +1,5 @@
+
+
 # lein-clojurescript
 
 [leiningen](https://github.com/technomancy/leiningen) plugin for clojurescript compilation.
@@ -64,6 +66,8 @@ Compile with advanced mode:
 ```
 lein compile '{:optimizations :advanced}'
 ```
+
+Or in your project.clj add `:cljs-optimizations :advanced`.
 
 Additional plugin-specific project.clj settings include:
 
